@@ -2,6 +2,7 @@
 .env.local
 .env.*.local
 mobile
+docs
 node_modules
 dist
 tsconfig.tsbuildinfo
