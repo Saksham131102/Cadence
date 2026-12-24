@@ -1,0 +1,12 @@
+node_modules/
+.expo/
+.env
+.env.*
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*service-account*.json
+.DS_Store
